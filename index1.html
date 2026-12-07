@@ -6,18 +6,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Portfolio</title>
+    <title>Anusha | Personal Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header>
-        <h2>My Portfolio</h2>
+    <!-- Navigation Bar -->
+    <header class="header">
 
-        <nav>
+        <a href="#home" class="logo">Anusha.</a>
+
+        <nav class="navbar">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#education">Education</a>
@@ -26,106 +27,246 @@
             <a href="#contact">Contact</a>
         </nav>
 
-        <button id="themeButton">Dark</button>
+        <button id="themeButton" class="theme-button">
+            Dark Mode
+        </button>
+
     </header>
 
-    <!-- Hero section -->
-    <section id="home">
-        <h1 id="greeting">Hello, I am Anusha</h1>
 
-        <p>Welcome to my personal portfolio.</p>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
 
-        <a href="#projects">View Projects</a>
-        <a href="#contact">Contact Me</a>
-    </section>
+        <div class="hero-content">
 
-    <!-- About section -->
-    <section id="about">
-        <h2>About Me</h2>
+            <p class="intro">Welcome to my portfolio</p>
 
-        <p>
-            I am a computer science student
-            interested in technology and web development.
-        </p>
-    </section>
+            <h1 id="greeting">
+                Hello, I am Anusha
+            </h1>
 
-    <!-- Education section -->
-    <section id="education">
-        <h2>Education</h2>
+            <h2>Computer Science Student</h2>
 
-        <table>
-            <tr>
-                <th>Course</th>
-                <th>Institute</th>
-                <th>Year</th>
-            </tr>
+            <p>
+                I am interested in technology,
+                programming and web development.
+                I enjoy learning new things and
+                building creative projects.
+            </p>
 
-            <tr>
-                <td>B.Tech CSE</td>
-                <td>My College</td>
-                <td>2025 - 2028</td>
-            </tr>
-        </table>
-    </section>
+            <div class="hero-buttons">
 
-    <!-- Skills section -->
-    <section id="skills">
-        <h2>Skills</h2>
+                <a href="#projects" class="btn">
+                    View Projects
+                </a>
 
-        <div class="skills">
-            <div>HTML</div>
-            <div>CSS</div>
-            <div>JavaScript</div>
-            <div>Python</div>
-            <div>Git</div>
-            <div>SQL</div>
-        </div>
-    </section>
+                <a href="#contact" class="btn secondary-btn">
+                    Contact Me
+                </a>
 
-    <!-- Projects section -->
-    <section id="projects">
-        <h2>Projects</h2>
+            </div>
 
-        <div class="project-card">
-            <h3>Project 1</h3>
-            <p>My first web development project.</p>
-            <a href="#">View Project</a>
         </div>
 
-        <div class="project-card">
-            <h3>Project 2</h3>
-            <p>My second project.</p>
-            <a href="#">View Project</a>
+        <div class="hero-image">
+
+            <img
+                src="images/profile.jpg"
+                alt="Anusha profile photograph"
+                class="profile-photo"
+            >
+
         </div>
 
-        <div class="project-card">
-            <h3>Project 3</h3>
-            <p>My third project.</p>
-            <a href="#">View Project</a>
-        </div>
     </section>
 
-    <!-- Contact section -->
-    <section id="contact">
-        <h2>Contact Me</h2>
 
-        <form id="contactForm">
-            <input type="text" placeholder="Your Name" required>
+    <!-- About Section -->
+    <section id="about" class="section">
 
-            <input type="email" placeholder="Your Email" required>
+        <h2 class="section-title">About Me</h2>
 
-            <textarea placeholder="Your Message" required></textarea>
+        <div class="about-content">
 
-            <button type="submit">Send</button>
+            <p>
+                Hello! I am Anusha, a Computer Science
+                Engineering student.
+
+                I am interested in software development,
+                problem solving and technology.
+
+                I enjoy exploring new ideas and improving
+                my technical knowledge through practical
+                projects.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>B.Tech CSE</td>
+                        <td>My College</td>
+                        <td>2025 - 2028</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">HTML</div>
+
+            <div class="skill-card">CSS</div>
+
+            <div class="skill-card">JavaScript</div>
+
+            <div class="skill-card">Python</div>
+
+            <div class="skill-card">SQL</div>
+
+            <div class="skill-card">Git & GitHub</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    A personal portfolio website created
+                    using HTML, CSS and JavaScript.
+                </p>
+
+                <a href="#home">View Project</a>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>Calculator</h3>
+
+                <p>
+                    A simple calculator project for
+                    performing basic mathematical operations.
+                </p>
+
+                <a href="#">View Project</a>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>Student Management</h3>
+
+                <p>
+                    A beginner project to understand
+                    student information management.
+                </p>
+
+                <a href="#">View Project</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <form id="contactForm" class="contact-form">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Your Message"
+                required
+            ></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
         </form>
+
+        <p id="formMessage"></p>
+
     </section>
+
 
     <!-- Footer -->
-    <footer>
-        <p>© 2026 My Portfolio</p>
+    <footer class="footer">
+
+        <p>
+            © 2026 Anusha. All Rights Reserved.
+        </p>
+
+        <p>Built with HTML, CSS and JavaScript.</p>
+
     </footer>
 
+
+    <!-- JavaScript -->
     <script src="script.js"></script>
 
 </body>
+
 </html>
