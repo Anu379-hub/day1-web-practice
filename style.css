@@ -1,18 +1,124 @@
-body {
-    background-color: lightblue;
-    font-family: Arial;
-    text-align: center;
-    padding-top: 100px;
+
+/* General styling */
+
+* {
+    box-sizing: border-box;
 }
 
-h1 {
-    color: darkblue;
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+/* Sections */
+
+section {
+    padding: 40px 5%;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Skills */
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.skills div {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* Projects */
+
+.project-card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* Contact */
+
+input,
+textarea {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    margin: 10px 0;
 }
 
 button {
-    background-color: blue;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: white;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .skills {
+        grid-template-columns: 1fr;
+    }
+}
+.dark-mode {
+    background-color: #222;
     color: white;
-    padding: 12px 25px;
-    border: none;
-    border-radius: 8px;
+}
+
+.dark-mode header,
+.dark-mode footer,
+.dark-mode .skills div,
+.dark-mode .project-card {
+    background-color: #333;
+    color: white;
+}
+
+.dark-mode a {
+    color: white;
 }

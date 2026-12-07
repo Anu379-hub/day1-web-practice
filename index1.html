@@ -1,18 +1,131 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <title>My First Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Hello, I'm Anusha!</h1>
-    <p>Welcome to my first website.</p>
+    <!-- Header -->
+    <header>
+        <h2>My Portfolio</h2>
 
-    <button id="myButton">Click Me!</button>
-    <p id="message">I am learning web development.</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button id="themeButton">Dark</button>
+    </header>
+
+    <!-- Hero section -->
+    <section id="home">
+        <h1 id="greeting">Hello, I am Anusha</h1>
+
+        <p>Welcome to my personal portfolio.</p>
+
+        <a href="#projects">View Projects</a>
+        <a href="#contact">Contact Me</a>
+    </section>
+
+    <!-- About section -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+            I am a computer science student
+            interested in technology and web development.
+        </p>
+    </section>
+
+    <!-- Education section -->
+    <section id="education">
+        <h2>Education</h2>
+
+        <table>
+            <tr>
+                <th>Course</th>
+                <th>Institute</th>
+                <th>Year</th>
+            </tr>
+
+            <tr>
+                <td>B.Tech CSE</td>
+                <td>My College</td>
+                <td>2025 - 2028</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Skills section -->
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="skills">
+            <div>HTML</div>
+            <div>CSS</div>
+            <div>JavaScript</div>
+            <div>Python</div>
+            <div>Git</div>
+            <div>SQL</div>
+        </div>
+    </section>
+
+    <!-- Projects section -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project-card">
+            <h3>Project 1</h3>
+            <p>My first web development project.</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Project 2</h3>
+            <p>My second project.</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Project 3</h3>
+            <p>My third project.</p>
+            <a href="#">View Project</a>
+        </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Portfolio</p>
+    </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>
