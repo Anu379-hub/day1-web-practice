@@ -101,3 +101,8 @@ a{
 form div{
     margin: 5px 0;
 }
+textarea {
+    width: 250px;
+    height: 70px;
+    resize: vertical;
+}

@@ -11,7 +11,7 @@
       <h1> <em>welcome to my portfolio </em></h1>
       <div>
       <a href = "#about"><button type = "About" class="button"> About me </button></a> 
-      <a href = "#contacts"><button type = "contact me" class="button"> contact me </button></a>
+      <a href = "#contact"><button type = "contact me" class="button"> contact me </button></a>
       <a href = "#projects"><button type = "my projects" class="button"> my projects </button></a>
       <a href = "#skills"> <button type = "skills" class="button"> skills </button></a>
       </div>
@@ -63,19 +63,21 @@
      </table>
 
       </section>
-      <section id = "contacts">
+      <section id = "contact">
          <h1> <em>Contact me</em> </h1>
    
      <form action ="">
-      <div>
-         <p> feel free to reach out to me at any time! </p>
-         <label for = "name"> name: </label>
-        <input type = "text" id = "name" >
-      </div>
+        <div>
+            <p>Feel free to reach out to me!</p>
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+        </div>
+
          <div>
-         <label for = "email" > email: </label>
-        <input type = "email" id = "email">
-         </div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+        </div>
         <div>
          <b> Choose your gender: </b>
         <input type = "radio" id = "male" name = "gender" value = "male">
@@ -94,10 +96,11 @@
         <label for = "AL-ML"> Artificial Intelligence </label>
 
          </div>
-         <div>
-            label for = "bio"> bio up to 200 characters: </label><br>
-        <textarea id = "bio" name = "bio" rows = "4" cols  = "50"></textarea>
-         </div>
+        <div>
+            <label for="bio">Bio (up to 200 characters):</label>
+            <textarea id="bio" name="bio"
+                rows="3" maxlength="200"></textarea>
+        </div>
          
         <button type = "submit"class = "submit"> submit </button>
      </form>
