@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel ="stylesheet" href="styles.css">
+</head>
+<body>
+   <header>
+      <h1> <em>welcome to my portfolio </em></h1>
+      <div>
+      <a href = "#about"><button type = "About" class="button"> About me </button></a> 
+      <a href = "#contact"><button type = "contact me" class="button"> contact me </button></a>
+      <a href = "#projects"><button type = "my projects" class="button"> my projects </button></a>
+      <a href = "#skills"> <button type = "skills" class="button"> skills </button></a>
+      </div>
+      
+
+   </header>
+
+
+   <main>
+      <section id = "about">
+         <h1> <em>Anusha Ulli</em> </h1>
+         <img src = "anu.jpg" alt = "a photo of me" width = "250"height = "300"> <br><br>
+     
+     <p> I am a web developer with a passion for creating beautiful and functional websites. </p>
+     <p> I am currently pursuing a degree in Computer Science from <em>RGUKTN iiit</em>  </p>
+     <p> I have experience with HTML, CSS, JavaScript, and various web development frameworks. </p>
+      </section>
+
+
+      <section id = "skills">
+         <h1> <em>my skills</em> </h1>
+              <ol>
+                  <li> HTML </li>
+                  <li> CSS </li>
+                  <li> JavaScript </li>
+             </ol>
+      </section>
+
+
+
+      <section id = "projects">
+         <h1> <em>MY PROJECTS</em> </h1>
+     <table border = "1" cellpadding = "10" cellspacing = "0">
+       <tr>
+         <th> project name </th>
+         <th> project description</th>
+       </tr>
+       <tr>
+         <td> portfolio website </td>
+         <td> i have built a responsive portfolio website </td>
+       </tr>
+       <tr>
+         <td> python project </td>
+         <td> i have built a simple python application </td>
+       </tr>
+
+     </table>
+
+     </table>
+
+      </section>
+      <section id = "contacts">
+         <h1> <em>Contact me</em> </h1>
+   
+     <form action ="">
+      <div>
+         <p> feel free to reach out to me at any time! </p>
+         <label for = "name"> name: </label>
+        <input type = "text" id = "name" >
+      </div>
+         <div>
+         <label for = "email" > email: </label>
+        <input type = "email" id = "email">
+         </div>
+        <div>
+         <b> Choose your gender: </b>
+        <input type = "radio" id = "male" name = "gender" value = "male">
+        <label for  ="male"> male</label> 
+        <input type = "radio" id = "female" name = "gender" value = "female">
+        <label for = "female" > female </label>
+        </div>
+         <div>
+            <b>select your interests: </b>
+        <input type = "checkbox" id = "web development" name = "interest" value=" webdevelopment">
+        <label for = "web development"> web development </label>
+
+        <input type = "checkbox" id = "data science" name=" interest" value ="satascience">
+        <label for = "data science"> data science </label>
+        <input type = "checkbox" id = "AL-ML" name = "interest" value = "AL-ML">
+        <label for = "AL-ML"> Artificial Intelligence </label>
+
+         </div>
+         <div>
+            label for = "bio"> bio up to 200 characters: </label><br>
+        <textarea id = "bio" name = "bio" rows = "4" cols  = "50"></textarea>
+         </div>
+         
+        <button type = "submit"class = "submit"> submit </button>
+     </form>
+      </section>
+
+   </main>
+   <a href=" "> <button type = "topbutton "class = "topbutton"> top </button></a>
+
+
+   <footer>
+      <p> @2029 my portfolio </p>
+
+   </footer>
+
+     
+</body>
+</html>
